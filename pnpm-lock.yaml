@@ -8,6 +8,7 @@ overrides:
   follow-redirects: ^1.15.9
   ws: ^8.20.1
   vite: ^5.4.19
+  axios: ^1.15.2
 
 importers:
 
@@ -1112,9 +1113,6 @@ packages:
   available-typed-arrays@1.0.7:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
-
-  axios@0.27.2:
-    resolution: {integrity: sha512-t+yRIyySRTp/wua5xEr+z1q60QmLq8ABsS5O9Me1AsE5dfKqgnCFzwiCZZ/cGNd1lq4/7akDWMxdhVlucjmnOQ==}
 
   axios@1.16.1:
     resolution: {integrity: sha512-caYkukvroVPO8KrzuJEb50Hm07KwfBZPEC3VeFHTsqWHvKTsy54hjJz9BS/cdaypROE2rH6xvm9mHX4fgWkr3A==}
@@ -4138,13 +4136,6 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  axios@0.27.2:
-    dependencies:
-      follow-redirects: 1.16.0
-      form-data: 4.0.5
-    transitivePeerDependencies:
-      - debug
-
   axios@1.16.1:
     dependencies:
       follow-redirects: 1.16.0
@@ -4773,12 +4764,13 @@ snapshots:
   gap-nodejs-sdk@1.0.841:
     dependencies:
       '@xuantan97/remote-pay-cloud': 1.0.3
-      axios: 0.27.2
+      axios: 1.16.1
       dayjs: 1.11.20
       js-file-download: 0.4.12
       tslib: 2.8.1
     transitivePeerDependencies:
       - debug
+      - supports-color
 
   gap-payment-pax-provider@1.0.75: {}
 
